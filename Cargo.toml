@@ -7,7 +7,7 @@ authors = ["EvoShift Contributors"]
 license = "MIT"
 description = "Universal smart automatic transmission (TCU) companion app for Assetto Corsa EVO"
 readme = "README.md"
-repository = "https://github.com/hazaroo/evoshift-tcu"
+repository = "https://github.com/apoS1ken/evoshift-tcu"
 keywords = ["assetto-corsa-evo", "simracing", "transmission", "tcu", "telemetry"]
 categories = ["games", "simulation"]
 

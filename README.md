@@ -1,7 +1,7 @@
 # EvoShift TCU
 
-[![CI](https://github.com/hazaroo/evoshift-tcu/actions/workflows/ci.yml/badge.svg)](https://github.com/hazaroo/evoshift-tcu/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/hazaroo/evoshift-tcu?label=release)](https://github.com/hazaroo/evoshift-tcu/releases/latest)
+[![CI](https://github.com/apoS1ken/evoshift-tcu/actions/workflows/ci.yml/badge.svg)](https://github.com/apoS1ken/evoshift-tcu/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/apoS1ken/evoshift-tcu?label=release)](https://github.com/apoS1ken/evoshift-tcu/releases/latest)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Platform: Windows x64](https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-0078D4.svg)](#)
 
@@ -9,7 +9,7 @@
 
 It reads Assetto Corsa EVO's live shared memory telemetry (`Local\acevo_pmf_*`) in strictly **read-only** mode, runs an adaptive **ZF 8HP / Porsche PDK / BMW Drivelogic-inspired** shift controller at ~200 Hz, and sends focus-guarded hardware scan-code key presses (`SendInput`) — working universally with **steering wheels, gamepads, and keyboards** with zero DLL injection, zero vJoy, and zero modified game files.
 
-**Latest version:** `v1.0.0` · **Download:** [GitHub Releases](https://github.com/hazaroo/evoshift-tcu/releases/latest) · **License:** [MIT](LICENSE) · **Docs:** [English Guide](docs/USER_GUIDE.md) · [Türkçe Kılavuz](docs/TR_KULLANIM.md)
+**Latest version:** `v1.0.0` · **Download:** [GitHub Releases](https://github.com/apoS1ken/evoshift-tcu/releases/latest) · **License:** [MIT](LICENSE) · **Docs:** [English Guide](docs/USER_GUIDE.md) · [Türkçe Kılavuz](docs/TR_KULLANIM.md)
 
 ---
 
@@ -105,7 +105,7 @@ Press **`F10`** → **Controls & Setup** → enable **Unlock HUD Drag** → drag
 ## Safety, SmartScreen & SHA-256 Verification
 
 - **100% Read-Only & Online Safe:** Opens AC EVO shared memory exclusively with `OpenFileMappingW(FILE_MAP_READ)` and sends focus-guarded `SendInput` events. Zero memory writes, zero DLL injection, zero game file edits, zero network activity. See [SECURITY.md](SECURITY.md).
-- **Windows SmartScreen Notice:** Because **EvoShift TCU** is a free, unsigned indie open-source executable, Windows Defender SmartScreen may display *"Windows protected your PC"* on first run. Click **More info → Run anyway**, verify your download against `SHA256SUMS.txt` on the [Releases page](https://github.com/hazaroo/evoshift-tcu/releases/latest), or compile it yourself:
+- **Windows SmartScreen Notice:** Because **EvoShift TCU** is a free, unsigned indie open-source executable, Windows Defender SmartScreen may display *"Windows protected your PC"* on first run. Click **More info → Run anyway**, verify your download against `SHA256SUMS.txt` on the [Releases page](https://github.com/apoS1ken/evoshift-tcu/releases/latest), or compile it yourself:
   ```powershell
   Get-FileHash -Algorithm SHA256 .\evoshift-tcu.exe
   ```

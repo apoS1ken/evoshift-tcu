@@ -28,7 +28,7 @@ You can verify the integrity of your download in three ways:
 
 If you discover a security issue, unsafe memory handling, unintended key-injection behavior, or privilege-escalation risk:
 
-- Please open a **Private Security Advisory** on GitHub (`https://github.com/hazaroo/evoshift-tcu/security/advisories/new`) if possible, or file an issue at `https://github.com/hazaroo/evoshift-tcu/issues` with the `[SECURITY]` prefix (do not include personal tokens or sensitive system data).
+- Please open a **Private Security Advisory** on GitHub (`https://github.com/apoS1ken/evoshift-tcu/security/advisories/new`) if possible, or file an issue at `https://github.com/apoS1ken/evoshift-tcu/issues` with the `[SECURITY]` prefix (do not include personal tokens or sensitive system data).
 - Include the EvoShift TCU version, Windows version, and clear reproduction steps.
 
 ## Supported Versions
