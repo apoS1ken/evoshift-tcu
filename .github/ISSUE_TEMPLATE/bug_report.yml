@@ -1,0 +1,85 @@
+name: Bug Report
+description: Report unexpected shifting, HUD, keybind, or crash behavior in EvoShift TCU.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting an issue! Please include the **Copy Test Summary** output from `Diagnostics & Recorder` if you captured a session.
+
+  - type: input
+    id: evoshift_version
+    attributes:
+      label: EvoShift TCU Version
+      placeholder: v1.0.0
+    validations:
+      required: true
+
+  - type: input
+    id: acevo_version
+    attributes:
+      label: Assetto Corsa EVO Version
+      placeholder: e.g. v0.10.2
+    validations:
+      required: true
+
+  - type: input
+    id: car_track
+    attributes:
+      label: Car & Track
+      placeholder: e.g. Mercedes-AMG GT 63 @ Eifel
+    validations:
+      required: true
+
+  - type: dropdown
+    id: controller
+    attributes:
+      label: Primary Controller
+      options:
+        - Steering Wheel & Pedals
+        - Gamepad (Xbox / PlayStation)
+        - Keyboard
+        - Mixed / Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: drive_mode
+    attributes:
+      label: Active Drive Mode
+      options:
+        - ECO
+        - COMFORT
+        - SPORT
+        - TRACK
+        - AUTO-SYNC
+        - MANUAL
+    validations:
+      required: false
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened & how to reproduce?
+      description: Describe what you expected versus what EvoShift TCU did.
+    validations:
+      required: true
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: Test Summary / Logs (Optional)
+      description: Paste the output of "Copy Test Summary" or relevant lines from *_summary.txt.
+      render: text
+    validations:
+      required: false
+
+  - type: textarea
+    id: config
+    attributes:
+      label: config.json Snippet (Optional)
+      description: Paste relevant settings (keys, HUD, override policy) if applicable.
+      render: json
+    validations:
+      required: false

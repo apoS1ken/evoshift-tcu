@@ -1,0 +1,43 @@
+name: CI
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+  workflow_dispatch:
+
+jobs:
+  build-and-test:
+    runs-on: windows-latest
+    defaults:
+      run:
+        shell: pwsh
+    env:
+      CARGO_TERM_COLOR: always
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Rust stable toolchain
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          components: clippy
+
+      - name: Cache Cargo dependencies
+        uses: Swatinem/rust-cache@v2
+
+      - name: Run Clippy (-D warnings)
+        run: cargo clippy --all-targets -- -D warnings
+
+      - name: Run unit & scenario tests
+        run: cargo test -- --nocapture
+
+      - name: Run closed-loop synthetic evaluator (24 scenarios)
+        run: cargo run --profile fast-test --bin evoshift_eval -- --synthetic-only
+
+      - name: Build static release executable
+        env:
+          RUSTFLAGS: "-C target-feature=+crt-static"
+        run: cargo build --release --bin evoshift-tcu

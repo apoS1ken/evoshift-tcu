@@ -1,0 +1,49 @@
+[package]
+name = "evoshift-tcu"
+version = "1.0.0"
+edition = "2021"
+default-run = "evoshift-tcu"
+authors = ["EvoShift Contributors"]
+license = "MIT"
+description = "Universal smart automatic transmission (TCU) companion app for Assetto Corsa EVO"
+readme = "README.md"
+repository = "https://github.com/hazaroo/evoshift-tcu"
+keywords = ["assetto-corsa-evo", "simracing", "transmission", "tcu", "telemetry"]
+categories = ["games", "simulation"]
+
+[dependencies]
+eframe = { version = "0.31", default-features = true }
+windows-sys = { version = "0.59", features = [
+    "Win32_Foundation",
+    "Win32_System_Memory",
+    "Win32_UI_Input",
+    "Win32_UI_Input_KeyboardAndMouse",
+    "Win32_UI_Input_XboxController",
+    "Win32_Devices_HumanInterfaceDevice",
+    "Win32_Media_Audio",
+    "Win32_UI_WindowsAndMessaging",
+    "Win32_System_Threading",
+    "Win32_System_LibraryLoader",
+    "Win32_Security",
+    "Win32_Graphics_Dwm",
+    "Win32_Graphics_Gdi",
+    "Win32_System_ProcessStatus",
+] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+crossbeam-channel = "0.5"
+parking_lot = "0.12"
+chrono = { version = "0.4", features = ["clock"] }
+
+[profile.fast-test]
+inherits = "dev"
+opt-level = 1
+debug = false
+incremental = true
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = true
+panic = "abort"

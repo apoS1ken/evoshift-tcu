@@ -1,0 +1,15 @@
+# Rust build artifacts
+/target
+/target_v2
+
+# Local packaged binaries, release staging & personal user data
+/dist/
+/release-out/
+config.json
+baseline*.json
+
+# Logs & recordings
+*.jsonl
+*_summary.txt
+*.log
+*.tmp
