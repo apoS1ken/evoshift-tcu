@@ -54,7 +54,7 @@ jobs:
           Write-Host $deps
           $forbidden = @("vcruntime", "msvcp", "libgcc", "libstdc++", "libwinpthread")
           foreach ($dll in $forbidden) {
-            if ($deps -match $dll) {
+            if ($deps -match [regex]::Escape($dll)) {
               throw "Forbidden non-OS runtime DLL detected: $dll"
             }
           }
