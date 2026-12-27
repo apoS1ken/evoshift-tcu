@@ -9,7 +9,15 @@
 
 It reads Assetto Corsa EVO's live shared memory telemetry (`Local\acevo_pmf_*`) in strictly **read-only** mode, runs an adaptive **ZF 8HP / Porsche PDK / BMW Drivelogic-inspired** shift controller at ~200 Hz, and sends focus-guarded hardware scan-code key presses (`SendInput`) — working universally with **steering wheels, gamepads, and keyboards** with zero DLL injection, zero vJoy, and zero modified game files.
 
-**Latest version:** `v1.0.0` · **Download:** [GitHub Releases](https://github.com/apoS1ken/evoshift-tcu/releases/latest) · **License:** [MIT](LICENSE) · **Docs:** [English Guide](docs/USER_GUIDE.md) · [Türkçe Kılavuz](docs/TR_KULLANIM.md)
+**Latest version:** `v1.0.0` · **Download:** [GitHub Releases](https://github.com/apoS1ken/evoshift-tcu/releases/latest) · [Overtake.gg](https://www.overtake.gg/downloads/evoshift-tcu-%E2%80%94-smart-automatic-transmission-zf-pdk-style.90363/) · **Demo:** [YouTube](https://youtu.be/7_yw_ye66ZQ) · **License:** [MIT](LICENSE) · **Docs:** [English Guide](docs/USER_GUIDE.md) · [Türkçe Kılavuz](docs/TR_KULLANIM.md)
+
+---
+
+## Demo Video
+
+[![EvoShift TCU Demo Video](https://img.youtube.com/vi/7_yw_ye66ZQ/maxresdefault.jpg)](https://youtu.be/7_yw_ye66ZQ)
+
+*Click the preview above to watch **EvoShift TCU** in action on [YouTube](https://youtu.be/7_yw_ye66ZQ).*
 
 ---
 
